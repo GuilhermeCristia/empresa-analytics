@@ -1,0 +1,16 @@
+{
+    "pesos": {
+        "produtividade": 0.3,
+        "satisfacao": 0.2,
+        "competencia": 0.2,
+        "lucro": 0.3
+    },
+    "limites": {
+        "aprovacao": 75,
+        "alerta": 60
+    },
+    "metas": {
+        "vendas_mensal": 50000,
+        "margem_minima": 35
+    }
+}
